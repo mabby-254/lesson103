@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Raj's Friends Birthdays</title>
+</head>
+<body>
+
+<h2>Enter Raj's Friends Birthdays</h2>
+
+<form method="POST">
+Friend 1 Birthday: <input type="text" name="shaun"><br><br>
+Friend 2 Birthday: <input type="text" name="shayo"><br><br>
+Friend 3 Birthday: <input type="text" name="rick"><br><br>
+Friend 4 Birthday: <input type="text" name="emmanuel"><br><br>
+Friend 5 Birthday: <input type="text" name="william"><br><br>
+
+<input type="submit" value="Show Birthdays">
+</form>
+
+<h3>Birthdays</h3>
+<ul>
+{% for name, date in friends.items() %}
+<li>{{name}} : {{date}}</li>
+{% endfor %}
+</ul>
+
+</body>
+</html>
